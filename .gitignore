@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Build artifacts & downloaded tool binaries
+build_cache/
+build_out/
+build_work/
+release/
+
+# Runtime outputs, state, and user-specific files
+_cache/
+output_clips/
+state.json
+failed_clips.csv
+cookies.txt
+urls.txt
