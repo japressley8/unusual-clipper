@@ -157,8 +157,11 @@ The slideshow tool looks for clips in a Drive folder called **Submission YEAR** 
 
 ## Part 5: Make this year's slideshow
 
-1. In Google Drive, find **last year's** Try Not To Laugh slideshow (for example **TRY NOT TO LAUGH 2026**).
-2. Right-click it and choose **Make a copy**.
+1. In Google Drive, find **last year's** Try Not To Laugh slideshow (for example **TRY NOT TO LAUGH 2026**), or open the **example template slideshow** here:
+   - **Example TNTL Slideshow (with built-in script):** https://docs.google.com/presentation/d/113vUtUrQhKlU6fTVLQrFocI_Zygf8YgZWhHL9ygrE44/edit?usp=sharing
+2. Make your own copy (this preserves the built-in Google Apps Script and the **Try Not To Laugh** menu):
+   - From Google Drive: right-click the file and choose **Make a copy**.
+   - From inside the opened slideshow: click **File** -> **Make a copy** -> **Entire presentation**.
 3. Rename the copy for this year (for example **TRY NOT TO LAUGH 2027**).
 4. Open your **copy**. Do not edit last year's original.
 5. Change the **challenges**:
@@ -344,6 +347,6 @@ How it is built, in brief: `UnusualClipper.exe` is a small program that runs the
 | See what failed | Open **failed_clips.csv** in the output folder |
 | Resume after a stop | Run it again with the same links |
 | Upload picks | Drive > **Submission YEAR** folder > drag and drop |
-| Make the slideshow | Copy last year's TNTL, change challenges, use the **Try Not To Laugh** menu |
+| Make the slideshow | Copy last year's TNTL (or the [example template](https://docs.google.com/presentation/d/113vUtUrQhKlU6fTVLQrFocI_Zygf8YgZWhHL9ygrE44/edit?usp=sharing)), change challenges, use the **Try Not To Laugh** menu |
 | Channel link | https://www.youtube.com/c/UnusualVideos |
 | Source code (GitHub) | https://github.com/japressley8/unusual-clipper |
